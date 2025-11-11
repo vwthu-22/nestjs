@@ -8,7 +8,7 @@ async function bootstrap() {
   app.useGlobalPipes(new ValidationPipe());
   
   app.enableCors({
-    origin: 'http://localhost:3001', // Cho phép React frontend truy cập
+    origin: 'http://localhost:3001',
     credentials: true,
   });
 
